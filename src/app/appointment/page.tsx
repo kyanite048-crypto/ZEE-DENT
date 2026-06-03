@@ -52,7 +52,7 @@ export default function Appointment() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/assets/images/booking-hero.jpg"
-            alt="Book Appointment at WhitePearl Dental"
+            alt="Book Appointment at Zee Dent"
             fill
             className="object-cover opacity-30"
             priority
@@ -64,7 +64,7 @@ export default function Appointment() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="font-heading text-4xl md:text-5xl lg:text-6xl text-white mb-6"
+              className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white mb-6"
             >
               Book Your Visit
             </motion.h1>
@@ -83,16 +83,16 @@ export default function Appointment() {
       {/* Booking Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-start">
             {/* Booking Form */}
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className="bg-white p-8 rounded-lg border border-primary-gold"
+              className="bg-white p-4 sm:p-6 lg:p-8 rounded-lg border border-primary-gold"
             >
-              <h2 className="font-heading text-3xl text-black mb-6">Schedule Your Appointment</h2>
+              <h2 className="font-heading text-2xl sm:text-3xl text-black mb-6">Schedule Your Appointment</h2>
               <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Personal Information */}
                 <div className="space-y-6">
@@ -171,7 +171,7 @@ export default function Appointment() {
                       ))}
                     </select>
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                     <div>
                       <label htmlFor="date" className="block font-ui text-sm text-black mb-2">
                         Preferred Date
@@ -275,15 +275,15 @@ export default function Appointment() {
             </motion.div>
 
             {/* Booking Information */}
-            <div className="space-y-8">
+            <div className="space-y-6 sm:space-y-8">
               <motion.div
                 initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.8 }}
                 viewport={{ once: true }}
-                className="bg-white p-8 rounded-lg border border-primary-gold"
+                className="bg-white p-4 sm:p-6 lg:p-8 rounded-lg border border-primary-gold"
               >
-                <h3 className="font-heading text-2xl text-black mb-6">What to Expect</h3>
+                <h3 className="font-heading text-xl sm:text-2xl text-black mb-6">What to Expect</h3>
                 <div className="space-y-4">
                   <p className="font-body text-black">
                     Your journey to a perfect smile begins with a comprehensive consultation. During your visit, our expert team will:
@@ -316,9 +316,9 @@ export default function Appointment() {
                 viewport={{ once: true }}
                 className="bg-black p-8 rounded-lg"
               >
-                <h3 className="font-heading text-2xl text-white mb-6">New Patient? Special Offer</h3>
+                <h3 className="font-heading text-xl sm:text-2xl text-white mb-6">New Patient? Special Offer</h3>
                 <p className="font-body text-white mb-6">
-                  First-time patients receive a complimentary consultation and comprehensive dental examination worth $350.
+                  First-time patients receive a complimentary consultation and comprehensive dental examination worth 5000.ETB
                 </p>
                 <ul className="space-y-3">
                   <li className="flex items-start">
@@ -341,9 +341,9 @@ export default function Appointment() {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
                 viewport={{ once: true }}
-                className="bg-white p-8 rounded-lg border border-primary-gold"
+                className="bg-white p-4 sm:p-6 lg:p-8 rounded-lg border border-primary-gold"
               >
-                <h3 className="font-heading text-2xl text-black mb-6">Insurance & Payment</h3>
+                <h3 className="font-heading text-xl sm:text-2xl text-black mb-6">Insurance & Payment</h3>
                 <p className="font-body text-black mb-4">
                   We accept most major insurance plans and offer flexible payment options to make your dental care accessible.
                 </p>
@@ -358,3 +358,4 @@ export default function Appointment() {
     </main>
   );
 } 
+

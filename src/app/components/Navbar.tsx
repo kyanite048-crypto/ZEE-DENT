@@ -20,22 +20,22 @@ export default function Navbar() {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className="w-full bg-white border-b border-primary-gold/10"
+      className="w-full bg-white border-b border-primary-gold/10 sticky top-0 z-50"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-24">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center h-16 sm:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center flex-shrink-0">
             <motion.span 
               whileHover={{ scale: 1.02 }}
-              className="text-3xl font-heading font-normal text-black tracking-wide"
+              className="text-xl sm:text-2xl md:text-3xl font-heading font-normal text-black tracking-wide"
             >
-              WhitePearl
+              Zee Dent
             </motion.span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-10">
+          <div className="hidden md:flex items-center space-x-8 lg:space-x-10">
             {navLinks.map((link) => (
               <motion.div
                 key={link.href}
@@ -43,7 +43,7 @@ export default function Navbar() {
               >
                 <Link
                   href={link.href}
-                  className="font-ui text-sm text-black hover:text-primary-gold transition-all duration-300 tracking-wide"
+                  className="font-ui text-xs sm:text-sm text-black hover:text-primary-gold transition-all duration-300 tracking-wide"
                 >
                   {link.label}
                 </Link>
@@ -51,11 +51,11 @@ export default function Navbar() {
             ))}
             <motion.div
               whileHover={{ scale: 1.05 }}
-              className="ml-4"
+              className="ml-2 lg:ml-4"
             >
               <Link
                 href="/appointment"
-                className="font-ui text-sm px-6 py-3 bg-black text-white hover:bg-primary-gold transition-all duration-300 rounded-full tracking-wide"
+                className="font-ui text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-3 bg-black text-white hover:bg-primary-gold hover:text-black transition-all duration-300 rounded-full tracking-wide whitespace-nowrap"
               >
                 Book Appointment
               </Link>
@@ -68,11 +68,12 @@ export default function Navbar() {
               whileHover={{ scale: 1.05 }}
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 rounded-full hover:bg-primary-gold/10 transition-all duration-300"
+              aria-label="Toggle menu"
             >
               {isOpen ? (
-                <RiCloseLine className="w-7 h-7 text-primary-gold" />
+                <RiCloseLine className="w-6 h-6 text-primary-gold" />
               ) : (
-                <RiMenu4Line className="w-7 h-7 text-primary-gold" />
+                <RiMenu4Line className="w-6 h-6 text-primary-gold" />
               )}
             </motion.button>
           </div>
@@ -86,7 +87,7 @@ export default function Navbar() {
         transition={{ duration: 0.3 }}
         className={`md:hidden ${isOpen ? 'block' : 'hidden'}`}
       >
-        <div className="px-4 pt-2 pb-6 bg-white border-t border-primary-gold/10">
+        <div className="px-3 pt-2 pb-6 bg-white border-t border-primary-gold/10 space-y-1">
           {navLinks.map((link) => (
             <motion.div
               key={link.href}
@@ -94,7 +95,7 @@ export default function Navbar() {
             >
               <Link
                 href={link.href}
-                className="block py-4 font-ui text-sm text-black hover:text-primary-gold transition-all duration-300 tracking-wide"
+                className="block px-3 py-3 font-ui text-sm text-black hover:text-primary-gold transition-all duration-300 tracking-wide rounded-lg hover:bg-primary-gold/5"
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}
@@ -103,11 +104,11 @@ export default function Navbar() {
           ))}
           <motion.div
             whileHover={{ scale: 1.02 }}
-            className="mt-4"
+            className="mt-4 pt-4 border-t border-primary-gold/10"
           >
             <Link
               href="/appointment"
-              className="block w-full text-center font-ui text-sm px-6 py-3 bg-black text-white hover:bg-primary-gold transition-all duration-300 rounded-full tracking-wide"
+              className="block w-full text-center font-ui text-sm px-4 py-3 bg-black text-white hover:bg-primary-gold hover:text-black transition-all duration-300 rounded-full tracking-wide"
               onClick={() => setIsOpen(false)}
             >
               Book Appointment
@@ -117,4 +118,4 @@ export default function Navbar() {
       </motion.div>
     </motion.nav>
   );
-} 
+}

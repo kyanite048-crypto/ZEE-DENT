@@ -332,14 +332,14 @@ export default function Services() {
       </section>
 
       {/* Category Navigation */}
-      <section className="py-10 sm:py-12 bg-white border-b border-primary-gold">
+      <section className="py-8 sm:py-10 lg:py-12 bg-white border-b border-primary-gold">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-3 lg:gap-4">
             {categories.map((category) => (
               <button
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
-                className={`px-4 sm:px-6 py-2 sm:py-3 rounded-full font-ui text-sm tracking-wide transition-all duration-300 ${
+                className={`px-3 sm:px-6 py-2 sm:py-3 text-xs sm:text-sm rounded-full font-ui text-sm tracking-wide transition-all duration-300 ${
                   activeCategory === category.id
                     ? "bg-primary-gold text-black"
                     : "bg-white text-black border-2 border-primary-gold hover:bg-primary-gold hover:text-black"
@@ -353,10 +353,10 @@ export default function Services() {
       </section>
 
       {/* Services Grid */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white">
+      <section className="py-12 sm:py-14 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5 }}
@@ -369,7 +369,7 @@ export default function Services() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="bg-white border border-primary-gold rounded-lg overflow-hidden group hover:shadow-xl transition-shadow duration-300 flex flex-col"
               >
-                <div className="relative h-52 sm:h-56 lg:h-64 overflow-hidden">
+                <div className="relative h-40 sm:h-48 lg:h-56 overflow-hidden">
                   <Image
                     src={service.image}
                     alt={service.title}
@@ -383,8 +383,8 @@ export default function Services() {
                     </span>
                   </div>
                 </div>
-                <div className="p-6 lg:p-8 flex-grow flex flex-col">
-                  <h2 className="font-heading text-xl lg:text-2xl text-black mb-4">{service.title}</h2>
+                <div className="p-4 sm:p-6 lg:p-8 flex-grow flex flex-col">
+                  <h2 className="font-heading text-lg sm:text-xl lg:text-2xl text-black mb-4">{service.title}</h2>
                   <p className="font-body text-black mb-6">{service.description}</p>
                   <div className="space-y-3 mt-auto">
                     {service.features.map((feature, idx) => (

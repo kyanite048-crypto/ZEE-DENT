@@ -1,8 +1,8 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { RiMapPin2Line, RiPhoneLine, RiMailLine, RiInstagramLine, RiFacebookLine, RiTwitterXLine, RiGithubLine } from 'react-icons/ri';
+import { RiMapPin2Line, RiPhoneLine, RiMailLine, RiInstagramLine } from 'react-icons/ri';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,58 +10,51 @@ export default function Footer() {
   return (
     <footer className="bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-12">
           {/* Clinic Info */}
           <div className="space-y-4">
-            <h3 className="font-heading text-2xl text-white">
-              WhitePearl
+            <h3 className="font-heading text-xl sm:text-2xl text-white">
+              Zee Dent
             </h3>
-            <p className="font-body text-sm text-white">
-              Luxury dental care for those who appreciate excellence in dental health and aesthetics.
+            <p className="font-body text-sm text-white leading-relaxed">
+              Modern dental care in Addis Ababa with comfort, precision, and a smile-first approach.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex space-x-4 pt-2">
               <motion.a
                 whileHover={{ y: -2 }}
-                href="https://instagram.com"
+                href="https://t.me/zeedent"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-gold hover:opacity-80 transition-opacity"
+                title="Telegram"
+              >
+                <span className="text-lg">&#9992;</span>
+              </motion.a>
+              <motion.a
+                whileHover={{ y: -2 }}
+                href="https://www.tiktok.com/@zeedent"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-gold hover:opacity-80 transition-opacity"
+                title="TikTok"
+              >
+                <span className="text-lg">&#127925;</span>
+              </motion.a>
+              <motion.a
+                whileHover={{ y: -2 }}
+                href="https://www.instagram.com/zeedent"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-primary-gold hover:opacity-80 transition-opacity"
               >
                 <RiInstagramLine className="w-6 h-6" />
               </motion.a>
-              <motion.a
-                whileHover={{ y: -2 }}
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-gold hover:opacity-80 transition-opacity"
-              >
-                <RiFacebookLine className="w-6 h-6" />
-              </motion.a>
-              <motion.a
-                whileHover={{ y: -2 }}
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-gold hover:opacity-80 transition-opacity"
-              >
-                <RiTwitterXLine className="w-6 h-6" />
-              </motion.a>
-              <motion.a
-                whileHover={{ y: -2 }}
-                href="https://github.com/Ruhanpaco/dental-clinic"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-gold hover:opacity-80 transition-opacity"
-              >
-                <RiGithubLine className="w-6 h-6" />
-              </motion.a>
             </div>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-heading text-xl mb-4 text-white">Quick Links</h4>
+            <h4 className="font-heading text-lg sm:text-xl mb-4 text-white">Quick Links</h4>
             <ul className="space-y-2">
               <li>
                 <Link href="/services" className="font-ui text-sm text-white hover:text-primary-gold transition-colors">
@@ -93,24 +86,24 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h4 className="font-heading text-xl mb-4 text-white">Contact Us</h4>
+            <h4 className="font-heading text-lg sm:text-xl mb-4 text-white">Contact Us</h4>
             <ul className="space-y-4">
-              <li className="flex items-center space-x-3">
-                <RiMapPin2Line className="w-5 h-5 text-primary-gold" />
+              <li className="flex items-start space-x-3">
+                <RiMapPin2Line className="w-5 h-5 text-primary-gold flex-shrink-0 mt-0.5" />
                 <span className="font-ui text-sm text-white">
-                  123 Luxury Lane, Beverly Hills, CA 90210
+                  Bole, Addis Ababa, Ethiopia
                 </span>
               </li>
               <li className="flex items-center space-x-3">
-                <RiPhoneLine className="w-5 h-5 text-primary-gold" />
-                <a href="tel:+1234567890" className="font-ui text-sm text-white hover:text-primary-gold transition-colors">
-                  (123) 456-7890
+                <RiPhoneLine className="w-5 h-5 text-primary-gold flex-shrink-0" />
+                <a href="tel:+251911234567" className="font-ui text-sm text-white hover:text-primary-gold transition-colors">
+                  +251 911 234 567
                 </a>
               </li>
               <li className="flex items-center space-x-3">
-                <RiMailLine className="w-5 h-5 text-primary-gold" />
-                <a href="mailto:info@whitepearl.com" className="font-ui text-sm text-white hover:text-primary-gold transition-colors">
-                  info@whitepearl.com
+                <RiMailLine className="w-5 h-5 text-primary-gold flex-shrink-0" />
+                <a href="mailto:info@zeedent.com" className="font-ui text-sm text-white hover:text-primary-gold transition-colors">
+                  info@zeedent.com
                 </a>
               </li>
             </ul>
@@ -118,32 +111,15 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="mt-12 pt-8 border-t border-primary-gold/20">
-          <p className="text-center text-sm font-ui text-white">
-            © {currentYear} WhitePearl Dental Clinic. All rights reserved.
+        <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-primary-gold/20">
+          <p className="text-center text-xs sm:text-sm font-ui text-white">
+            © {currentYear} Zee Dent Dental Clinic. All rights reserved.
           </p>
-          <p className="text-center text-sm font-ui text-white mt-2">
-            Made with ❤️ by <a 
-              href="https://www.ruhanpacolli.online/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-primary-gold hover:opacity-80 transition-opacity"
-            >
-              Ruhan Pacolli
-            </a>
-          </p>
-          <p className="text-center text-sm font-ui text-white/80 mt-1">
-            <a 
-              href="https://dental-clinic-ivory.vercel.app/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-primary-gold hover:opacity-80 transition-opacity"
-            >
-              View Live Demo
-            </a>
+          <p className="text-center text-xs sm:text-sm font-ui text-white mt-2">
+            Made with ❤️ by <span className="text-primary-gold">lu1zsec(yab)</span>
           </p>
         </div>
       </div>
     </footer>
   );
-} 
+}

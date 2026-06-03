@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <main>
       {/* Hero Section */}
-      <section className="relative min-h-screen bg-white">
+      <section className="relative min-h-screen md:min-h-full bg-white">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <Image
@@ -22,42 +22,42 @@ export default function Home() {
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-screen flex items-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-screen sm:h-full flex items-center py-20 sm:py-0">
           <div className="max-w-2xl">
             <motion.h1 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="font-heading text-5xl sm:text-6xl lg:text-7xl text-white leading-tight mb-6"
+              className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-tight mb-6"
             >
-              Experience Luxury
-              <span className="block">Dental Care</span>
+              Your Smile Deserves
+              <span className="block">Expert Care</span>
             </motion.h1>
             
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="font-body text-lg sm:text-xl text-white mb-8 leading-relaxed"
+              className="font-body text-lg sm:text-xl text-white mb-8 leading-relaxed max-w-2xl"
             >
-              Where artistry meets dentistry. Discover a new standard of dental excellence in Beverly Hills.
+              Experience modern, comfortable dental care at Zee Dent Dental Clinic in Addis Ababa. From routine checkups to cosmetic treatments, we help you smile with confidence.
             </motion.p>
 
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="flex flex-col sm:flex-row gap-4"
+              className="flex flex flex-col sm:flex-row gap-3 sm:gap-4"
             >
               <Link 
                 href="/appointment"
-                className="inline-block bg-primary-gold hover:bg-primary-gold text-black font-ui text-sm tracking-wide px-8 py-4 rounded-full transition-all duration-300"
+                className="inline-block bg-primary-gold hover:bg-primary-gold text-black font-ui text-sm tracking-wide px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-all duration-300"
               >
-                Book Your Visit
+                Book Appointment
               </Link>
               <Link 
                 href="/services"
-                className="inline-block bg-white hover:bg-white text-black font-ui text-sm tracking-wide px-8 py-4 rounded-full transition-all duration-300"
+                className="inline-block bg-white hover:bg-white text-black font-ui text-sm tracking-wide px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-all duration-300"
               >
                 Explore Services
               </Link>
@@ -67,13 +67,13 @@ export default function Home() {
       </section>
 
       {/* Welcome Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
             <div>
-              <h2 className="font-heading text-4xl text-black mb-6">Welcome to WhitePearl Dental</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl text-black mb-6">Welcome to Zee Dent</h2>
               <p className="font-body text-lg text-black mb-8 leading-relaxed">
-                At WhitePearl, we believe in delivering more than just dental care we create confident smiles that leave lasting impressions. Our state-of-the-art facility combines luxury with cutting-edge technology to provide an unparalleled dental experience.
+                At Zee Dent, we believe in delivering more than just dental care—we create confident smiles that leave lasting impressions. Our modern facility combines professional expertise with patient comfort to provide a welcoming dental experience.
               </p>
               <Link 
                 href="/about"
@@ -95,15 +95,15 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-heading text-4xl text-black mb-4">Our Premium Services</h2>
+            <h2 className="font-heading text-3xl sm:text-4xl text-black mb-4">Our Premium Services</h2>
             <p className="font-body text-lg text-black max-w-2xl mx-auto">
               Experience comprehensive dental care with our range of specialized services
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {/* Service Cards */}
             {[
               {
@@ -129,7 +129,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 border border-primary-gold"
               >
-                <div className="relative h-64">
+                <div className="relative h-48 sm:h-56 lg:h-64">
                   <Image
                     src={service.image}
                     alt={service.title}
@@ -156,7 +156,7 @@ export default function Home() {
       {/* Stats Section */}
       <section className="py-20 bg-black text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
             {[
               { number: "15+", label: "Years of Excellence" },
               { number: "10k+", label: "Smiles Transformed" },
@@ -170,7 +170,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="text-center"
               >
-                <div className="font-heading text-4xl text-primary-gold mb-2">{stat.number}</div>
+                <div className="font-heading text-2xl sm:text-3xl lg:text-4xl text-primary-gold mb-2">{stat.number}</div>
                 <div className="font-ui text-sm tracking-wide text-white">{stat.label}</div>
               </motion.div>
             ))}
@@ -179,30 +179,30 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-heading text-4xl text-black mb-4">Patient Testimonials</h2>
+            <h2 className="font-heading text-3xl sm:text-4xl text-black mb-4">Patient Testimonials</h2>
             <p className="font-body text-lg text-black max-w-2xl mx-auto">
               Hear what our valued patients have to say about their experience
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
-                name: "Sarah Johnson",
-                text: "The level of care and attention to detail at WhitePearl is exceptional. I couldn&apos;t be happier with my results!",
-                role: "Executive"
+                name: "Hana Tesfaye",
+                text: "Zee Dent made my treatment comfortable from start to finish. The team explained everything clearly and I felt very well cared for.",
+                role: "Patient"
               },
               {
-                name: "Michael Chen",
-                text: "A truly luxurious dental experience. The team made me feel comfortable and confident throughout my treatment.",
-                role: "Entrepreneur"
+                name: "Dawit Alemu",
+                text: "The clinic is clean, modern, and welcoming. I booked my appointment easily and the service was professional.",
+                role: "Business Owner"
               },
               {
-                name: "Emma Davis",
-                text: "From the moment you walk in, you know you're in good hands. The results exceeded my expectations!",
-                role: "Artist"
+                name: "Mekdes Girma",
+                text: "I went in for teeth cleaning and left very happy with the result. Friendly doctors, smooth process, and great attention to detail.",
+                role: "Patient"
               }
             ].map((testimonial, index) => (
               <motion.div
@@ -235,7 +235,7 @@ export default function Home() {
           </p>
           <Link 
             href="/appointment"
-            className="inline-block bg-primary-gold hover:bg-primary-gold text-black font-ui text-sm tracking-wide px-12 py-4 rounded-full transition-all duration-300"
+            className="inline-block bg-primary-gold hover:bg-primary-gold text-black font-ui text-sm tracking-wide px-8 sm:px-12 py-3 sm:py-4 rounded-full transition-all duration-300"
           >
             Book Your Consultation
           </Link>
@@ -244,3 +244,5 @@ export default function Home() {
     </main>
   );
 }
+
+

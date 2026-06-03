@@ -55,11 +55,11 @@ export default function About() {
   return (
     <main>
       {/* Hero Section */}
-      <section className="relative min-h-[60vh] bg-black flex items-center">
+      <section className="relative min-h-screen sm:min-h-\[60vh\] bg-black flex items-center">
         <div className="absolute inset-0 z-0">
           <Image
             src="/assets/images/about-hero.jpg"
-            alt="WhitePearl Dental Clinic"
+            alt="Zee Dent Dental Clinic"
             fill
             className="object-cover opacity-50"
             priority
@@ -72,12 +72,12 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="max-w-3xl"
           >
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white mb-6">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white mb-6">
               Excellence in
               <span className="block">Dental Care</span>
             </h1>
             <p className="font-body text-lg text-white mb-8 leading-relaxed">
-              At WhitePearl, we combine artistry with advanced dentistry to deliver exceptional care in a luxurious environment.
+              At Zee Dent, we combine artistry with advanced dentistry to deliver exceptional care in a luxurious environment.
             </p>
           </motion.div>
         </div>
@@ -93,10 +93,10 @@ export default function About() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              <h2 className="font-heading text-3xl lg:text-4xl text-black mb-6">Our Legacy of Excellence</h2>
+              <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl text-black mb-6">Our Legacy of Excellence</h2>
               <div className="space-y-6">
                 <p className="font-body text-black">
-                  Founded in 2008, WhitePearl Dental Clinic has established itself as Beverly Hills&apos; premier destination for luxury dental care. Our journey began with a vision to transform the dental experience into something extraordinary.
+                  Founded in 2020, Zee Dent Dental Clinic has established itself as Addis Ababa&apos;s trusted destination for professional dental care. Our journey began with a vision to transform the dental experience into something welcoming and comfortable.
                 </p>
                 <p className="font-body text-black">
                   Over the years, we&apos;ve consistently invested in cutting-edge technology and assembled a team of world-class professionals, setting new standards in dental excellence.
@@ -115,7 +115,7 @@ export default function About() {
             >
               <Image
                 src="/assets/images/clinic-exterior.jpg"
-                alt="WhitePearl Dental Clinic Exterior"
+                alt="Zee Dent Dental Clinic Exterior"
                 fill
                 className="object-cover"
               />
@@ -128,12 +128,12 @@ export default function About() {
       <section className="py-20 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-heading text-3xl lg:text-4xl text-white mb-6">Our Core Values</h2>
+            <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl text-white mb-6">Our Core Values</h2>
             <p className="font-body text-lg text-white max-w-2xl mx-auto">
               These principles guide every aspect of our practice, ensuring we deliver the highest standard of care.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-4 sm:p-6 lg:p-8">
             {values.map((value, index) => (
               <motion.div
                 key={value.title}
@@ -141,7 +141,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-white p-8 rounded-lg text-center"
+                className="bg-white p-4 sm:p-6 lg:p-4 sm:p-6 lg:p-8 rounded-lg text-center"
               >
                 <div className="w-16 h-16 mx-auto mb-6">
                   <Image
@@ -163,12 +163,12 @@ export default function About() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-heading text-3xl lg:text-4xl text-black mb-6">Meet Our Expert Team</h2>
+            <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl text-black mb-6">Meet Our Expert Team</h2>
             <p className="font-body text-lg text-black max-w-2xl mx-auto">
               Our team of highly skilled professionals is committed to providing you with exceptional care.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-4 sm:p-6 lg:p-8 lg:gap-10">
             {team.map((member, index) => (
               <motion.div
                 key={member.name}
@@ -178,7 +178,7 @@ export default function About() {
                 viewport={{ once: true }}
                 className="bg-white border border-primary-gold rounded-lg overflow-hidden group"
               >
-                <div className="relative h-80 overflow-hidden">
+                <div className="relative h-56 sm:h-64 lg:h-80 overflow-hidden">
                   <Image
                     src={member.image}
                     alt={member.name}
@@ -186,8 +186,8 @@ export default function About() {
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-8">
-                  <h3 className="font-heading text-2xl text-black mb-2">{member.name}</h3>
+                <div className="p-4 sm:p-6 lg:p-8">
+                  <h3 className="font-heading text-xl sm:text-2xl text-black mb-2">{member.name}</h3>
                   <p className="font-ui text-primary-gold mb-2">{member.role}</p>
                   <p className="font-ui text-black text-sm mb-4">{member.credentials}</p>
                   <p className="font-body text-black">{member.description}</p>
@@ -208,7 +208,7 @@ export default function About() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              <h2 className="font-heading text-3xl lg:text-4xl text-white mb-6">State-of-the-Art Facility</h2>
+              <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl text-white mb-6">State-of-the-Art Facility</h2>
               <div className="space-y-6">
                 <p className="font-body text-white">
                   Our clinic is equipped with the latest dental technology and designed to provide a comfortable, luxurious experience. From our elegant reception area to our advanced treatment rooms, every space is crafted with your comfort in mind.
@@ -271,11 +271,11 @@ export default function About() {
       {/* CTA Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-heading text-3xl lg:text-4xl text-black mb-6">
-            Experience the WhitePearl Difference
+          <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl text-black mb-6">
+            Experience the Zee Dent Difference
           </h2>
           <p className="font-body text-lg text-black mb-8 max-w-2xl mx-auto">
-            Join us for a consultation and discover why we&apos;re Beverly Hills&apos; premier choice for luxury dental care.
+            Join us for a consultation and discover why we&apos;re Addis Ababa&apos;s trusted choice for professional dental care.
           </p>
           <Link 
             href="/appointment"
@@ -288,3 +288,5 @@ export default function About() {
     </main>
   );
 } 
+
+

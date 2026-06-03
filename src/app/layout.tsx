@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dental Clinic - Demo",
-  description: "Luxury dental clinic website featuring elegant design with Next.js, TailwindCSS, and seamless appointment booking system. Built with modern tech stack and premium aesthetics.",
+  title: "Zee Dent Dental Clinic | Modern Dental Care in Addis Ababa",
+  description: "Zee Dent Dental Clinic provides modern, comfortable, and professional dental care in Addis Ababa, Ethiopia. Expert dentists, state-of-the-art technology, and premium service.",
 };
 
 export default function RootLayout({
